@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}
+Login Page
+{% endblock %}
+{% block content %}
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for msg in messages %}
+                <p>{{msg}}</p>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+<form action="#" class="form form-control" method="post" >
+    <input type="text" class="form-control" name="nm"  />
+    <button class="btn btn-primary" type="submit" value="submit" >SUBMIT</button>
+</form>
+{% endblock %}

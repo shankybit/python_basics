@@ -1,0 +1,12 @@
+{% extends "base.html"%}
+{% block title %}
+Login page
+{% endblock %}
+{% block content %}
+<h2>Simple Login Form</h2>
+<form class="form form-control" action="#" method="post">
+    <input type="text" placeholder="Enter name" required class="form-control" name="username" />
+    <input type="text" placeholder="Enter email" required class="form-control" name="email" />
+    <button type="submit" value="submit" class="btn btn-primary" >SUBMIT</button>
+</form>
+{% endblock %}
